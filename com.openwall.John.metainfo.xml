@@ -103,5 +103,12 @@
       </description>
     </release>
   </releases>
+  <keywords>
+    <keyword>password cracker</keyword>
+    <keyword>security auditing</keyword>
+    <keyword>unix password cracking</keyword>
+    <keyword>offline hacking tool</keyword>
+    <keyword>crypt analysis</keyword>
+  </keywords>
 
 </component>
